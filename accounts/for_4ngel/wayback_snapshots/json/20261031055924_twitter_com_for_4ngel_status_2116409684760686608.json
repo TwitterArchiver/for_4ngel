@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1809604484173295620",
+    "conversation_id": "2116409684760686608",
+    "created_at": "2026-10-31T05:59:24.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T06:59:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116409684760686608"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "You can view and join @ptpr80 right away.",
+          "display_url": "t.me/ptpr80",
+          "end": 31,
+          "expanded_url": "https://t.me/ptpr80",
+          "start": 8,
+          "status": 200,
+          "title": "Angel 和 Sino893364（买药私）",
+          "unwound_url": "https://t.me/ptpr80",
+          "url": "https://t.co/n6auBe77G8"
+        },
+        {
+          "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+          "display_url": "x.com/i/chat/group_j…",
+          "end": 56,
+          "expanded_url": "https://x.com/i/chat/group_join/g2116409461778907319/m6abLeEzI8",
+          "images": [
+            {
+              "height": 1024,
+              "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=orig",
+              "width": 1024
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 33,
+          "status": 200,
+          "title": "X. It’s what’s happening",
+          "unwound_url": "https://x.com/",
+          "url": "https://t.co/QRxKf6WMOh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116409684760686608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "参与拼团的加群组https://t.co/n6auBe77G8或者https://t.co/QRxKf6WMOh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1809604484173295620",
+        "conversation_id": "2116409684760686608",
+        "created_at": "2026-10-31T05:59:24.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116409684760686608"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You can view and join @ptpr80 right away.",
+              "display_url": "t.me/ptpr80",
+              "end": 31,
+              "expanded_url": "https://t.me/ptpr80",
+              "start": 8,
+              "status": 200,
+              "title": "Angel 和 Sino893364（买药私）",
+              "unwound_url": "https://t.me/ptpr80",
+              "url": "https://t.co/n6auBe77G8"
+            },
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 56,
+              "expanded_url": "https://x.com/i/chat/group_join/g2116409461778907319/m6abLeEzI8",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2114577460566396928/wT0_YDwP?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 33,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/QRxKf6WMOh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116409684760686608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "参与拼团的加群组https://t.co/n6auBe77G8或者https://t.co/QRxKf6WMOh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T15:05:18.000Z",
+        "description": "小号@for_4ngel_2|我的爱人@Heisuan2333 |♂ | 双相情感障碍C-PTSD BPD-E | shtwt| 0D|学过一些人格学，心理学以及药理学最擅长的是依恋人格学和人格障碍学还有一些0D相关的药理学，有问题可以来找我可以把我当情绪垃圾桶，非常乐意解答希望你们都好好的，欢迎互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "for_4ngel_2"
+              },
+              {
+                "end": 31,
+                "start": 19,
+                "username": "Heisuan2333"
+              }
+            ]
+          }
+        },
+        "id": "1809604484173295620",
+        "is_identity_verified": false,
+        "location": "若能成為誰的心臟",
+        "most_recent_tweet_id": "2116409684760686608",
+        "name": "Angel",
+        "pinned_tweet_id": "2060574328085995870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809604484173295620/1780812121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058112788934098944/ke7b7Se3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 789,
+          "following_count": 442,
+          "like_count": 431,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 810
+        },
+        "url": "",
+        "username": "for_4ngel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

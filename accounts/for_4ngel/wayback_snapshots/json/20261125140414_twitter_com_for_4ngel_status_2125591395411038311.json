@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1809604484173295620",
+    "conversation_id": "2125561396897489053",
+    "created_at": "2026-11-25T14:04:14.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:04:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125591395411038311"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1874838241855352832",
+          "start": 0,
+          "username": "biliboardcn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125591395411038311",
+    "in_reply_to_user_id": "1874838241855352832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125590152739443187",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@biliboardcn 哎，销售和平台的工资主要是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1809604484173295620",
+        "conversation_id": "2125561396897489053",
+        "created_at": "2026-11-25T14:04:14.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:04:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125591395411038311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1874838241855352832",
+              "start": 0,
+              "username": "biliboardcn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125591395411038311",
+        "in_reply_to_user_id": "1874838241855352832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125590152739443187",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@biliboardcn 哎，销售和平台的工资主要是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874838241855352832",
+        "conversation_id": "2125561396897489053",
+        "created_at": "2026-11-25T13:59:18.000Z",
+        "display_text_range": [
+          11,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125590152739443187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1809604484173295620",
+              "start": 0,
+              "username": "for_4ngel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125590152739443187",
+        "in_reply_to_user_id": "1809604484173295620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125561396897489053",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@for_4ngel 爸爸，话说下次能不能单价压低一点😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T15:05:18.000Z",
+        "description": "小号@for_4ngel_2|我的爱人@Heisuan2333 |♂ | 双相情感障碍C-PTSD BPD-E | shtwt| 0D|学过一些人格学，心理学以及药理学最擅长的是依恋人格学和人格障碍学还有一些0D相关的药理学，有问题可以来找我可以把我当情绪垃圾桶，非常乐意解答希望你们都好好的，欢迎互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "for_4ngel_2"
+              },
+              {
+                "end": 31,
+                "start": 19,
+                "username": "Heisuan2333"
+              }
+            ]
+          }
+        },
+        "id": "1809604484173295620",
+        "is_identity_verified": false,
+        "location": "若能成為誰的心臟",
+        "most_recent_tweet_id": "2125591395411038311",
+        "name": "Angel",
+        "pinned_tweet_id": "2060574328085995870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809604484173295620/1780812121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058112788934098944/ke7b7Se3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1264,
+          "following_count": 436,
+          "like_count": 429,
+          "listed_count": 1,
+          "media_count": 100,
+          "tweet_count": 827
+        },
+        "url": "",
+        "username": "for_4ngel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder/knief\n无证含糖/已炸柜/精神病/码农/账号运营/B站7w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2125590934939488458",
+        "name": "零落",
+        "pinned_tweet_id": "2124878099024384120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874838241855352832/1794048281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1182,
+          "following_count": 1029,
+          "like_count": 2245,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 1220
+        },
+        "url": "",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1809604484173295620",
+    "conversation_id": "2126591261541011509",
+    "created_at": "2026-11-28T22:37:41.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T23:37:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126807769366065275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1970348095394455556",
+          "start": 0,
+          "username": "youbuse1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126807769366065275",
+    "in_reply_to_user_id": "1970348095394455556",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126806667904033081",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@youbuse1 还好两天卖完20kg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1809604484173295620",
+        "conversation_id": "2126591261541011509",
+        "created_at": "2026-11-28T22:37:41.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T23:37:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126807769366065275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1970348095394455556",
+              "start": 0,
+              "username": "youbuse1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126807769366065275",
+        "in_reply_to_user_id": "1970348095394455556",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126806667904033081",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@youbuse1 还好两天卖完20kg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1970348095394455556",
+        "conversation_id": "2126591261541011509",
+        "created_at": "2026-11-28T22:33:18.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T23:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126806667904033081"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1809604484173295620",
+              "start": 0,
+              "username": "for_4ngel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126806667904033081",
+        "in_reply_to_user_id": "1809604484173295620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126591261541011509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@for_4ngel 怎么卖的比我还快（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T15:05:18.000Z",
+        "description": "小号@for_4ngel_2|我的爱人@Heisuan2333 |♂ | 双相情感障碍C-PTSD BPD-E | shtwt| 0D|学过一些人格学，心理学以及药理学最擅长的是依恋人格学和人格障碍学还有一些0D相关的药理学，有问题可以来找我可以把我当情绪垃圾桶，非常乐意解答希望你们都好好的，欢迎互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "for_4ngel_2"
+              },
+              {
+                "end": 31,
+                "start": 19,
+                "username": "Heisuan2333"
+              }
+            ]
+          }
+        },
+        "id": "1809604484173295620",
+        "is_identity_verified": false,
+        "location": "若能成為誰的心臟",
+        "most_recent_tweet_id": "2126807769366065275",
+        "name": "Angel",
+        "pinned_tweet_id": "2060574328085995870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809604484173295620/1780812121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058112788934098944/ke7b7Se3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1711,
+          "following_count": 436,
+          "like_count": 432,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 839
+        },
+        "url": "",
+        "username": "for_4ngel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T04:43:04.000Z",
+        "description": "tg:https://t.co/MNmOgIviYi\npr:1.7/g\niso:46/t\n薬物乱用の経験があります。2008年生まれの男子高校生です。アスペルガー症候群の傾向もあります。友達を探しています。気軽に話しかけてくれると嬉しいです。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/IncSupOutreach",
+                "end": 26,
+                "expanded_url": "https://t.me/IncSupOutreach",
+                "start": 3,
+                "url": "https://t.co/MNmOgIviYi"
+              }
+            ]
+          }
+        },
+        "id": "1970348095394455556",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126806667904033081",
+        "name": "youbuse",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091248145133170688/zDScAkYI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 33,
+          "like_count": 1808,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "youbuse1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

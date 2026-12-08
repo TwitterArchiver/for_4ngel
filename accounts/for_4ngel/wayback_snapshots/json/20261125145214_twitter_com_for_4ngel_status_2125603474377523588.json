@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125603351111069696",
+        "3_2125603391938428929",
+        "3_2125603427355111424",
+        "3_2125603459449995264"
+      ]
+    },
+    "author_id": "1809604484173295620",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125603474377523588",
+    "created_at": "2026-11-25T14:52:14.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:52:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125603474377523588"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5Ab64gLdcP",
+          "end": 126,
+          "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/1",
+          "media_key": "3_2125603351111069696",
+          "start": 103,
+          "url": "https://t.co/5Ab64gLdcP"
+        },
+        {
+          "display_url": "pic.x.com/5Ab64gLdcP",
+          "end": 126,
+          "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/2",
+          "media_key": "3_2125603391938428929",
+          "start": 103,
+          "url": "https://t.co/5Ab64gLdcP"
+        },
+        {
+          "display_url": "pic.x.com/5Ab64gLdcP",
+          "end": 126,
+          "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/3",
+          "media_key": "3_2125603427355111424",
+          "start": 103,
+          "url": "https://t.co/5Ab64gLdcP"
+        },
+        {
+          "display_url": "pic.x.com/5Ab64gLdcP",
+          "end": 126,
+          "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/4",
+          "media_key": "3_2125603459449995264",
+          "start": 103,
+          "url": "https://t.co/5Ab64gLdcP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125603474377523588",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125603351111069696"
+      },
+      {
+        "media_key": "3_2125603391938428929"
+      },
+      {
+        "media_key": "3_2125603427355111424"
+      },
+      {
+        "media_key": "3_2125603459449995264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "买了pr的把快递运单撕了，要狗带的话把普瑞粉丢了然后私信和我说一句我好取消订单，之前一批有个买家狗带了晶哥找我做了半个小时笔录解释清楚了没什么事，但是反复被找真恶心吧，今天又看见了一个，哥几个我真想退出了 https://t.co/5Ab64gLdcP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2125603351111069696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-o_GRa8AAkPKb.jpg",
+        "width": 720
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2125603391938428929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-pBeXbAAE4sT4.jpg",
+        "width": 720
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2125603427355111424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-pDiTasAAZytP.jpg",
+        "width": 720
+      },
+      {
+        "height": 340,
+        "media_key": "3_2125603459449995264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-pFZ3bwAAFBwT.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125603351111069696",
+            "3_2125603391938428929",
+            "3_2125603427355111424",
+            "3_2125603459449995264"
+          ]
+        },
+        "author_id": "1809604484173295620",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125603474377523588",
+        "created_at": "2026-11-25T14:52:14.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:52:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125603474377523588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Ab64gLdcP",
+              "end": 126,
+              "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/1",
+              "media_key": "3_2125603351111069696",
+              "start": 103,
+              "url": "https://t.co/5Ab64gLdcP"
+            },
+            {
+              "display_url": "pic.x.com/5Ab64gLdcP",
+              "end": 126,
+              "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/2",
+              "media_key": "3_2125603391938428929",
+              "start": 103,
+              "url": "https://t.co/5Ab64gLdcP"
+            },
+            {
+              "display_url": "pic.x.com/5Ab64gLdcP",
+              "end": 126,
+              "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/3",
+              "media_key": "3_2125603427355111424",
+              "start": 103,
+              "url": "https://t.co/5Ab64gLdcP"
+            },
+            {
+              "display_url": "pic.x.com/5Ab64gLdcP",
+              "end": 126,
+              "expanded_url": "https://x.com/for_4ngel/status/2125603474377523588/photo/4",
+              "media_key": "3_2125603459449995264",
+              "start": 103,
+              "url": "https://t.co/5Ab64gLdcP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125603474377523588",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125603351111069696"
+          },
+          {
+            "media_key": "3_2125603391938428929"
+          },
+          {
+            "media_key": "3_2125603427355111424"
+          },
+          {
+            "media_key": "3_2125603459449995264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买了pr的把快递运单撕了，要狗带的话把普瑞粉丢了然后私信和我说一句我好取消订单，之前一批有个买家狗带了晶哥找我做了半个小时笔录解释清楚了没什么事，但是反复被找真恶心吧，今天又看见了一个，哥几个我真想退出了 https://t.co/5Ab64gLdcP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T15:05:18.000Z",
+        "description": "小号@for_4ngel_2|我的爱人@Heisuan2333 |♂ | 双相情感障碍C-PTSD BPD-E | shtwt| 0D|学过一些人格学，心理学以及药理学最擅长的是依恋人格学和人格障碍学还有一些0D相关的药理学，有问题可以来找我可以把我当情绪垃圾桶，非常乐意解答希望你们都好好的，欢迎互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "for_4ngel_2"
+              },
+              {
+                "end": 31,
+                "start": 19,
+                "username": "Heisuan2333"
+              }
+            ]
+          }
+        },
+        "id": "1809604484173295620",
+        "is_identity_verified": false,
+        "location": "若能成為誰的心臟",
+        "most_recent_tweet_id": "2125603474377523588",
+        "name": "Angel",
+        "pinned_tweet_id": "2060574328085995870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809604484173295620/1780812121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058112788934098944/ke7b7Se3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1274,
+          "following_count": 436,
+          "like_count": 430,
+          "listed_count": 1,
+          "media_count": 101,
+          "tweet_count": 829
+        },
+        "url": "",
+        "username": "for_4ngel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1809604484173295620",
+    "conversation_id": "2110265410209898824",
+    "created_at": "2026-10-14T07:04:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T08:04:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110265410209898824"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1754774517594181632",
+          "start": 3,
+          "username": "ValenceLab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110265410209898824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110239905846862177",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ValenceLab: 为我需要睡觉道歉。抱歉无法如你所愿熬夜到早晨6点。醒来后我已按约定隐藏推文，但这在你眼中依然是“不守信”\n\n你彻夜未眠，发推骂我，查到我的出生日期，算出亏损7360，私信要求我“把你心情弄好”\n\n我承诺的是“早晨”，醒来后已完成，因他人所言而强加…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3758,
+        "media_key": "3_2110239878650978304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkT_TXa4AAX5SP.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2225,
+        "media_key": "3_2110239889786867712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkT_82bEAAPPUs.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2110239897932218368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkUAbMbQAA1tm1.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1809604484173295620",
+        "conversation_id": "2110265410209898824",
+        "created_at": "2026-10-14T07:04:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T08:04:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110265410209898824"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1754774517594181632",
+              "start": 3,
+              "username": "ValenceLab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110265410209898824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110239905846862177",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ValenceLab: 为我需要睡觉道歉。抱歉无法如你所愿熬夜到早晨6点。醒来后我已按约定隐藏推文，但这在你眼中依然是“不守信”\n\n你彻夜未眠，发推骂我，查到我的出生日期，算出亏损7360，私信要求我“把你心情弄好”\n\n我承诺的是“早晨”，醒来后已完成，因他人所言而强加…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110239878650978304",
+            "3_2110239889786867712",
+            "3_2110239897932218368"
+          ]
+        },
+        "author_id": "1754774517594181632",
+        "conversation_id": "2110239905846862177",
+        "created_at": "2026-10-14T05:22:54.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:22:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110239905846862177"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5s1f1NbR5a",
+              "end": 156,
+              "expanded_url": "https://x.com/ValenceLab/status/2110239905846862177/photo/1",
+              "media_key": "3_2110239878650978304",
+              "start": 133,
+              "url": "https://t.co/5s1f1NbR5a"
+            },
+            {
+              "display_url": "pic.x.com/5s1f1NbR5a",
+              "end": 156,
+              "expanded_url": "https://x.com/ValenceLab/status/2110239905846862177/photo/1",
+              "media_key": "3_2110239889786867712",
+              "start": 133,
+              "url": "https://t.co/5s1f1NbR5a"
+            },
+            {
+              "display_url": "pic.x.com/5s1f1NbR5a",
+              "end": 156,
+              "expanded_url": "https://x.com/ValenceLab/status/2110239905846862177/photo/1",
+              "media_key": "3_2110239897932218368",
+              "start": 133,
+              "url": "https://t.co/5s1f1NbR5a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110239905846862177",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110239878650978304"
+          },
+          {
+            "media_key": "3_2110239889786867712"
+          },
+          {
+            "media_key": "3_2110239897932218368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 492,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "为我需要睡觉道歉。抱歉无法如你所愿熬夜到早晨6点。醒来后我已按约定隐藏推文，但这在你眼中依然是“不守信”\n\n你彻夜未眠，发推骂我，查到我的出生日期，算出亏损7360，私信要求我“把你心情弄好”\n\n我承诺的是“早晨”，醒来后已完成，因他人所言而强加的“6点”恕我不认 https://t.co/5s1f1NbR5a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T15:05:18.000Z",
+        "description": "小号@for_4ngel_2|我的爱人@Heisuan2333 |♂ | 双相情感障碍C-PTSD BPD-E | shtwt| 0D|学过一些人格学，心理学以及药理学最擅长的是依恋人格学和人格障碍学还有一些0D相关的药理学，有问题可以来找我可以把我当情绪垃圾桶，非常乐意解答希望你们都好好的，欢迎互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "for_4ngel_2"
+              },
+              {
+                "end": 31,
+                "start": 19,
+                "username": "Heisuan2333"
+              }
+            ]
+          }
+        },
+        "id": "1809604484173295620",
+        "is_identity_verified": false,
+        "location": "若能成為誰的心臟",
+        "most_recent_tweet_id": "2110265410209898824",
+        "name": "Angel",
+        "pinned_tweet_id": "2060574328085995870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809604484173295620/1780812121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058112788934098944/ke7b7Se3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 767,
+          "following_count": 449,
+          "like_count": 433,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 807
+        },
+        "url": "",
+        "username": "for_4ngel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-06T07:50:34.000Z",
+        "description": "我只是一只野生瓦楞斯∥官方论坛 https://t.co/I7gx0T63Cd∥在深山模仿古猿的神秘露营爱好者⛺∥神厨小瓦楞斯∥新群组链接↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "valence.top",
+                "end": 39,
+                "expanded_url": "http://valence.top",
+                "start": 16,
+                "url": "https://t.co/I7gx0T63Cd"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ValenceLab_Sph…",
+                "end": 23,
+                "expanded_url": "https://t.me/ValenceLab_Sphere",
+                "start": 0,
+                "url": "https://t.co/e7TrTwWJEE"
+              }
+            ]
+          }
+        },
+        "id": "1754774517594181632",
+        "is_identity_verified": false,
+        "location": "本栖湖",
+        "most_recent_tweet_id": "2110239905846862177",
+        "name": "𝗩𝗮𝗹𝗲𝗻𝗰𝗲🆁🅲 瓦楞斯",
+        "pinned_tweet_id": "2104243877247078561",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754774517594181632/1773760887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033925913575100419/x5z1bNHB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1496,
+          "following_count": 277,
+          "like_count": 612,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 659
+        },
+        "url": "https://t.co/e7TrTwWJEE",
+        "username": "ValenceLab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
